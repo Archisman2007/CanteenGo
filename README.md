@@ -9,5 +9,6 @@ A digital platform for streamline food ordering and seat booking as well as inve
 
 
 ## Tech
-HTML, CSS, JavaScript
+HTML
+
 
